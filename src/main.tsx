@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { createRoot } from 'react-dom/client';
+import './index.css';
 import { Mic, MicOff, Send, Radio, MessageSquare } from 'lucide-react';
 
 import {
@@ -14,7 +16,7 @@ import {
   TabInventoryItem,
 } from './types';
 import HUDOverlay from './components/HUDOverlay';
-import lailaCore from './components/lailaCore';
+import KirtiCore from './components/KirtiCore';
 import EarthCore from './components/EarthCore';
 import GalaxyGirlCore from './components/GalaxyGirlCore';
 import RedirectModal from './components/RedirectModal';
@@ -2418,7 +2420,7 @@ export default function App() {
             />
           ) : (
             <>
-              <lailaCore state={assistantState} onClick={handleCoreClick} />
+              <KirtiCore state={assistantState} onClick={handleCoreClick} />
               <div className="font-mono flex flex-col items-center select-none">
                 <div className="text-xs tracking-[0.25em] text-violet-400/80 uppercase font-bold">
                   <span>CORE_STATE // {assistantState}</span>
@@ -2604,3 +2606,5 @@ export default function App() {
     </div>
   );
 }
+
+createRoot(document.getElementById('root')!).render(<App />);
