@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { AssistantState } from '../types';
-import galaxyGirlImg from '../assets/images/laila_cosmic_muse_1796042559674.jpg';
+import galaxyGirlImg from '../assets/image/laila_cosmic_muse_1796042559674.jpg';
 
 interface GalaxyGirlCoreProps {
   state: AssistantState;
